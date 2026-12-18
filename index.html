@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Fast Food Demo</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>🍔 FAST FOOD DEMO</h1>
+    <div class="search">
+      <span>🔍</span>
+      <input id="search" type="search" placeholder="Taom qidirish..." autocomplete="off">
+    </div>
+  </header>
+
+  <nav id="categories" class="categories"></nav>
+
+  <main id="products" class="grid"></main>
+
+  <div class="bottom-bar">
+    <button id="cart-btn" class="cart-btn">🛒 Savatcha (0 so'm)</button>
+  </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h2>🛒 Savatcha</h2>
+        <button id="close-cart" class="close">✕</button>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div id="cart-summary" class="summary"></div>
+      <button id="order-btn" class="order-btn">✅ Buyurtma berish</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
